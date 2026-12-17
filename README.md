@@ -34,7 +34,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Ravennakit SDK](https://github.com/soundondigital/ravennakit) - Provides a cross-platform C++ SDK for professional networked audio using AES67, RAVENNA, and ST2110-30.
 - [Inferno](https://gitlab.com/lumifaza/inferno) - Open source implementation of Dante AoIP in Rust ([GitHub mirror](https://github.com/teodly/inferno/)).
 - [ROC-streaming](https://roc-streaming.org/) - A tool for streaming audio over IP networks using UDP or RTP, specialized for real-time streaming. You write the stream to one end and read it from another end. Roc handles all the complexities.
-- [Paradiso](https://github.com/TheChaseFiore/paradiso) - AES67 sender and receiver for Linux and macOS as a Rust library and command line tool, with its own PTP follower, SAP and RAVENNA discovery. In beta, tested against Dante devices in AES67 mode.
+- [Anyway Audio](https://anyway.audio) - AES67 and ST 2110-30 sender and receiver for Linux and macOS, as a Rust library and command line tool ([source](https://github.com/TheChaseFiore/paradiso)), with its own PTP follower, SAP and RAVENNA discovery. In beta, tested against Dante devices in AES67 mode.
 
 ### Closed Source
 
