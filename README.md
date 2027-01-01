@@ -32,6 +32,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [PAM](https://github.com/martim01/pam) - FOSS AES67 capable audio monitor.
 - [Snapcast](https://github.com/badaix/snapcast/tree/develop) - FOSS project for a Sonos-like multiroom solution, using a custom TCP-based protocol.
 - [Ravennakit SDK](https://github.com/soundondigital/ravennakit) - Provides a cross-platform C++ SDK for professional networked audio using AES67, RAVENNA, and ST2110-30.
+- [Polenta](https://github.com/polaris/polenta-aes67) - Small AES67 stack in C++17 for Linux with a portable core. Receives, plays and sends streams, tested with a Dante device in AES67 mode.
 - [Inferno](https://gitlab.com/lumifaza/inferno) - Open source implementation of Dante AoIP in Rust ([GitHub mirror](https://github.com/teodly/inferno/)).
 - [ROC-streaming](https://roc-streaming.org/) - A tool for streaming audio over IP networks using UDP or RTP, specialized for real-time streaming. You write the stream to one end and read it from another end. Roc handles all the complexities.
 
